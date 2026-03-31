@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍💻 About Me<br><br>🔭 I’m currently working on full-stack web development projects using MERN stack and building AI-based applications like personal assistants & 3D portfolio websites<br><br>🤝 I’m looking to collaborate on open-source MERN projects, AI tools, and innovative web applications<br><br>💬 Ask me about Java, Data Structures, Web Development (MongoDB, Express, React, Node), and basic AI integrations<br><br>🌱 I’m currently learning Advanced MERN stack, System Design, and AI/ML integration in web apps<br><br>⚡ Fun fact: I love combining creativity with tech — from building viral story content to developing smart AI tools 🚀
+ <br><br>🔭 I’m currently working on full-stack web development projects using MERN stack and building AI-based applications like personal assistants & 3D portfolio websites<br><br>🤝 I’m looking to collaborate on open-source MERN projects, AI tools, and innovative web applications<br><br>💬 Ask me about Java, Data Structures, Web Development (MongoDB, Express, React, Node), and basic AI integrations<br><br>🌱 I’m currently learning Advanced MERN stack, System Design, and AI/ML integration in web apps<br><br>⚡ Fun fact: I love combining creativity with tech — from building viral story content to developing smart AI tools 🚀
 
 
 ## 🌐 Socials:
